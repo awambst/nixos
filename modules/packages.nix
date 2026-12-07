@@ -1,7 +1,6 @@
 {
   pkgs,
   lib,
-  inputs,
   ...
 }:
 {
@@ -25,9 +24,6 @@
     # notifications
     libnotify
 
-    # confirm dialog
-    zenity
-
     alacritty
 
     pavucontrol
@@ -41,11 +37,10 @@
     strongswan
     openssl
 
-    #logseq
-
     fzf
-
     htop
+    ripgrep
+    ripgrep-all
 
     filezilla
 

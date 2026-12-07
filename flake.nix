@@ -2,8 +2,8 @@
   description = "My NixOS flake";
 
   inputs = {
-    #    nixpkgs.url = "github:NixOS/nixpkgs/26.05";
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+    nixpkgs.url = "github:NixOS/nixpkgs/26.11";
+    #nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
     sops-nix.url = "github:Mic92/sops-nix";
     serein = {
@@ -23,7 +23,6 @@
       system = "x86_64-linux";
       info = import ./info.nix;
       inherit (nixpkgs) lib;
-      modulesDir = ./modules;
 
       # Equivalent to ./modules/**/*.nix
       allModules = lib.filter (lib.hasSuffix ".nix") (
